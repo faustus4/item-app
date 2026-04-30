@@ -1,0 +1,7 @@
+CREATE TABLE IF NOT EXISTS Items (
+    Id   INTEGER PRIMARY KEY AUTOINCREMENT,
+    Name TEXT    NOT NULL
+);
+
+INSERT INTO Items (Name) VALUES ('Apple');
+INSERT INTO Items (Name) VALUES ('Banana');
